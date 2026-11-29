@@ -1,0 +1,11 @@
+employee_id,department,location,salary,tenure_years,performance_score
+E001,Engineering,Hyderabad,120000,4,4.5
+E002,Engineering,Hyderabad,100000,2,4.0
+E003,HR,Hyderabad,70000,3,4.2
+E004,Finance,Dubai,95000,5,4.6
+E005,Sales,Dubai,85000,1,3.8
+E006,Engineering,Dubai,130000,6,4.7
+E007,HR,Dubai,75000,2,4.1
+E008,Finance,Hyderabad,90000,4,4.3
+E009,Sales,Hyderabad,80000,3,4.0
+E010,Engineering,Hyderabad,110000,3,4.4
